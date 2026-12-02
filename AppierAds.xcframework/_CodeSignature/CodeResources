@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/AppierAds.framework/AppierAds</key>
 		<data>
-		a5nwvglg2MbCDpfPEG6Rs7NGvAI=
+		57TRjkR/++0c7++Fkdz4PLMACVo=
 		</data>
 		<key>ios-arm64/AppierAds.framework/Headers/AppierAds-Swift.h</key>
 		<data>
@@ -18,11 +18,11 @@
 		</data>
 		<key>ios-arm64/AppierAds.framework/Info.plist</key>
 		<data>
-		z5sYWrVkB6hwV4YQdrr9VhbbrZo=
+		hcEcg5n4xPBUcpDnU3Vlc35G628=
 		</data>
 		<key>ios-arm64/AppierAds.framework/Modules/AppierAds.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		AsyimbraG3ZfB7WGpEBTSbgeRYc=
+		HPGB8ZG+eD+9kpW/DD9le3+SUX0=
 		</data>
 		<key>ios-arm64/AppierAds.framework/Modules/AppierAds.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/AppierAds.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		QOgOgk8oealeVTrYTmnikLuh+PE=
+		2mq+u+b0rSqFSbsrWMghyulr8ag=
 		</data>
 		<key>ios-arm64/dSYMs/AppierAds.framework.dSYM/Contents/Resources/DWARF/AppierAds</key>
 		<data>
-		JG/ZMWy+T2Ohq0bTIEUjm/GRTp0=
+		fkn8aA6aUfd1s8QomMJlblR5c5g=
 		</data>
 		<key>ios-arm64/dSYMs/AppierAds.framework.dSYM/Contents/Resources/Relocations/aarch64/AppierAds.yml</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/AppierAds</key>
 		<data>
-		mb+rMKETg++KyEyr45yO9YYTu4A=
+		3F+vDm/3SegAZPYU1Tg0mUCuwgw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/Headers/AppierAds-Swift.h</key>
 		<data>
@@ -78,11 +78,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/Info.plist</key>
 		<data>
-		b8DERftEROmFHDDlLUDdgxf1Kwk=
+		UoIoZcaX2d3nD+QQCnR3ttDyM3k=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/Modules/AppierAds.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		AsyimbraG3ZfB7WGpEBTSbgeRYc=
+		HPGB8ZG+eD+9kpW/DD9le3+SUX0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/Modules/AppierAds.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -98,7 +98,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/Modules/AppierAds.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		AsyimbraG3ZfB7WGpEBTSbgeRYc=
+		HPGB8ZG+eD+9kpW/DD9le3+SUX0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/Modules/AppierAds.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -118,7 +118,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/_CodeSignature/CodeResources</key>
 		<data>
-		lSvr5RVCgM8+HCX3YgJu5DkKjM4=
+		lvTVz84u8K8YgczGxFB0RdLsLl8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/appier_browser_button_close.png</key>
 		<data>
@@ -130,11 +130,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AppierAds.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		QOgOgk8oealeVTrYTmnikLuh+PE=
+		2mq+u+b0rSqFSbsrWMghyulr8ag=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AppierAds.framework.dSYM/Contents/Resources/DWARF/AppierAds</key>
 		<data>
-		xFvASJD1V4oBHup74lgQjzvyH4w=
+		BlTT6xUjBwhsfMKj8PK8OBBIrPY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AppierAds.framework.dSYM/Contents/Resources/Relocations/aarch64/AppierAds.yml</key>
 		<data>
@@ -159,7 +159,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LH+nV5cTpC1BxXSDbnjXRJZlu5WJ0t425IfK9tdUrbk=
+			TWVANjBJm7qmzVoiShKDDPSMdqF+etsERyrKcuca+HM=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierAds.framework/Headers/AppierAds-Swift.h</key>
@@ -180,14 +180,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YXIIGMiIBMft02bzgM6zsdkQ7CdzMQp8JYTeozQhPZk=
+			SkmP4VqZoZvuJaCjqhWBoSNNtIUiwgv5ffE3494Hulo=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierAds.framework/Modules/AppierAds.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PTgUggbyibuOA4o+FdhR+yaJAFi6SF0M7EML52RWjIw=
+			mwctQYNl2Myl6gHWGMUAokhIIrGcZz0S1iTd+3OXbKU=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierAds.framework/Modules/AppierAds.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -236,14 +236,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rBgRhOHXF/2UbSqw0sqCYIgVrBpZTb3EhAd1HjxJkXc=
+			XhwdCYcDpXUwr/AGMbKcUXELVbBww3YQGWNn4oM/Lqs=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/AppierAds.framework.dSYM/Contents/Resources/DWARF/AppierAds</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7ZDVpQwq7dpG9qq+xXtmqyLiLyaE5ZSEOFbPEnnKkLM=
+			4pAjJdBlHrZrdgSFavMHIiURalWPqoaC2CoAnvHaxmI=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/AppierAds.framework.dSYM/Contents/Resources/Relocations/aarch64/AppierAds.yml</key>
@@ -264,7 +264,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			L4cwzeLlkwf2WXi/Pjg2y1fyYFiVQzRHBtWcVMi/+e0=
+			//lqZwcYNGq65YaK4X5AtYVgzCjw1j70yoAhqbR8meQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/Headers/AppierAds-Swift.h</key>
@@ -285,14 +285,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dDQaC0rnzG82Kb31xdCzzhu5mfPWj/B4N7gBtYoMZqk=
+			Ezh76X7b376yKcldpYs9u0RUX3IlrNK3kAY2Idz7728=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/Modules/AppierAds.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PTgUggbyibuOA4o+FdhR+yaJAFi6SF0M7EML52RWjIw=
+			mwctQYNl2Myl6gHWGMUAokhIIrGcZz0S1iTd+3OXbKU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/Modules/AppierAds.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -320,7 +320,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PTgUggbyibuOA4o+FdhR+yaJAFi6SF0M7EML52RWjIw=
+			mwctQYNl2Myl6gHWGMUAokhIIrGcZz0S1iTd+3OXbKU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/Modules/AppierAds.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -355,7 +355,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MzxtxN4S8kstaqqdzvTezAbvm/e7B6H3vX668h8PEl0=
+			vZAprD0Rl77WCfqJqK8drrF6om4n+QcviBPfLUmeDy0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierAds.framework/appier_browser_button_close.png</key>
@@ -376,14 +376,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rBgRhOHXF/2UbSqw0sqCYIgVrBpZTb3EhAd1HjxJkXc=
+			XhwdCYcDpXUwr/AGMbKcUXELVbBww3YQGWNn4oM/Lqs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AppierAds.framework.dSYM/Contents/Resources/DWARF/AppierAds</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			A/7Fs1cfJYLVVQez76+dQ44lUTzpbe1SABsgLjFFl6g=
+			XJKHILuq8UB0/MVPVZMu1Ne/8fQoqsPG3fz7yUBelRc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AppierAds.framework.dSYM/Contents/Resources/Relocations/aarch64/AppierAds.yml</key>

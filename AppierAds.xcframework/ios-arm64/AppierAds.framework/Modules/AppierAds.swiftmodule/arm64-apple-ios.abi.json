@@ -8420,7 +8420,7 @@
       "kind": "StringLiteral",
       "offset": 649,
       "length": 7,
-      "value": "\"2.2.0\""
+      "value": "\"0.0.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Base\/AppierBaseAd.swift",
