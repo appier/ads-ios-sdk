@@ -26,7 +26,7 @@ platform :ios do
     branch_name = options.fetch(:branch_name, "release_ads_sdk")
     framework_version = get_framework_version_ads_sdk
 
-    # Set Podspec version
+    # Record the released version
     version_file = {
       "version" => "v#{framework_version}"
     }
@@ -68,13 +68,6 @@ platform :ios do
         "title": "Release Ads SDK v#{framework_version}"
       }
     )
-  end
-
-  desc "Deploy Ads SDK Podspecs to CocoaPods Trunk"
-  lane :pods_ads_sdk do
-    Dir.chdir("..") do
-      sh "pod trunk push AppierAds.podspec --allow-warnings"
-    end
   end
 
   desc "Create Ads SDK release on GitHub"

@@ -1,20 +1,56 @@
 # AppierAds
 
-[![CI Status](https://img.shields.io/travis/appier/AppierAds.svg?style=flat)](https://travis-ci.org/appier/AppierAds)
-[![Version](https://img.shields.io/cocoapods/v/AppierAds.svg?style=flat)](https://cocoapods.org/pods/AppierAds)
-[![License](https://img.shields.io/cocoapods/l/AppierAds.svg?style=flat)](https://cocoapods.org/pods/AppierAds)
-[![Platform](https://img.shields.io/cocoapods/p/AppierAds.svg?style=flat)](https://cocoapods.org/pods/AppierAds)
+## Requirements
 
+- iOS 12.0+
+- [Aistra](https://github.com/appier/ads-aistra-ios), Appier's device-signal
+  SDK. AppierAds links it but does not contain it, so your app must ship both
+  frameworks. Swift Package Manager does this for you.
 
 ## Installation
 
-AppierAds is available through [CocoaPods](https://cocoapods.org). To install
-it, simply add the following line to your Podfile under all your targets:
+### Swift Package Manager
 
+In Xcode: **File ▸ Add Package Dependencies…** and enter
 
-```ruby
-pod 'AppierAds'
 ```
+https://github.com/appier/ads-ios-sdk
+```
+
+or add it to your `Package.swift`:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/appier/ads-ios-sdk", from: "2.2.0")
+],
+targets: [
+    .target(
+        name: "YourApp",
+        dependencies: [
+            .product(name: "AppierAds", package: "ads-ios-sdk")
+        ]
+    )
+]
+```
+
+Aistra is resolved automatically.
+
+### Direct download (manual)
+
+1. Download `AppierAdsFramework.zip` from the
+   [latest release](https://github.com/appier/ads-ios-sdk/releases) and unzip it.
+2. Download `AistraFramework.zip` from the
+   [Aistra release](https://github.com/appier/ads-aistra-ios/releases) that the
+   AppierAds release notes name, and unzip it.
+3. Drag `AppierAds.xcframework` and `Aistra.xcframework` into your target's
+   **Frameworks, Libraries, and Embedded Content** with **Embed & Sign**.
+
+### Moving from CocoaPods
+
+New versions are no longer published to CocoaPods. Versions already published
+there still install. To move, remove `pod 'AppierAds'` (and `pod 'AppierAistra'`
+if you list it) from your `Podfile`, run `pod install`, then add the package as
+above. `import AppierAds` does not change.
 
 ## Author
 
