@@ -924,6 +924,551 @@
         "moduleName": "AppierAds"
       },
       {
+        "kind": "TypeDecl",
+        "name": "APRBannerAdDelegate",
+        "printedName": "APRBannerAdDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "onAdNoBid",
+            "printedName": "onAdNoBid(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRBannerAd",
+                "printedName": "AppierAds.APRBannerAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRBannerAd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRBannerAdDelegate(im)onBannerAdNoBid:",
+            "mangledName": "$s9AppierAds19APRBannerAdDelegateP02onD5NoBidyyAA0cD0CF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRBannerAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRBannerAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onBannerAdNoBid:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdLoaded",
+            "printedName": "onAdLoaded(_:banner:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRBannerAd",
+                "printedName": "AppierAds.APRBannerAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRBannerAd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRBannerAdDelegate(im)onBannerAdLoaded:banner:",
+            "mangledName": "$s9AppierAds19APRBannerAdDelegateP02onD6Loaded_6banneryAA0cD0C_So6UIViewCtF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRBannerAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRBannerAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onBannerAdLoaded:banner:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdLoadedFailed",
+            "printedName": "onAdLoadedFailed(_:error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRBannerAd",
+                "printedName": "AppierAds.APRBannerAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRBannerAd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRError",
+                "printedName": "AppierAds.APRError",
+                "usr": "c:@M@AppierAds@objc(cs)APRError"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRBannerAdDelegate(im)onBannerAdLoadedFailed:error:",
+            "mangledName": "$s9AppierAds19APRBannerAdDelegateP02onD12LoadedFailed_5erroryAA0cD0C_AA8APRErrorCtF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRBannerAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRBannerAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onBannerAdLoadedFailed:error:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdImpressionRecorded",
+            "printedName": "onAdImpressionRecorded(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRBannerAd",
+                "printedName": "AppierAds.APRBannerAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRBannerAd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRBannerAdDelegate(im)onBannerAdImpressionRecorded:",
+            "mangledName": "$s9AppierAds19APRBannerAdDelegateP02onD18ImpressionRecordedyyAA0cD0CF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRBannerAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRBannerAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onBannerAdImpressionRecorded:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdImpressionRecordedFailed",
+            "printedName": "onAdImpressionRecordedFailed(_:error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRBannerAd",
+                "printedName": "AppierAds.APRBannerAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRBannerAd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRError",
+                "printedName": "AppierAds.APRError",
+                "usr": "c:@M@AppierAds@objc(cs)APRError"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRBannerAdDelegate(im)onBannerAdImpressionRecordedFailed:error:",
+            "mangledName": "$s9AppierAds19APRBannerAdDelegateP02onD24ImpressionRecordedFailed_5erroryAA0cD0C_AA8APRErrorCtF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRBannerAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRBannerAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onBannerAdImpressionRecordedFailed:error:",
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdClickedRecorded",
+            "printedName": "onAdClickedRecorded(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRBannerAd",
+                "printedName": "AppierAds.APRBannerAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRBannerAd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRBannerAdDelegate(im)onBannerAdClickedRecorded:",
+            "mangledName": "$s9AppierAds19APRBannerAdDelegateP02onD15ClickedRecordedyyAA0cD0CF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRBannerAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRBannerAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onBannerAdClickedRecorded:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdClickedRecordedFailed",
+            "printedName": "onAdClickedRecordedFailed(_:error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRBannerAd",
+                "printedName": "AppierAds.APRBannerAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRBannerAd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRError",
+                "printedName": "AppierAds.APRError",
+                "usr": "c:@M@AppierAds@objc(cs)APRError"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRBannerAdDelegate(im)onBannerAdClickedRecordedFailed:error:",
+            "mangledName": "$s9AppierAds19APRBannerAdDelegateP02onD21ClickedRecordedFailed_5erroryAA0cD0C_AA8APRErrorCtF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRBannerAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRBannerAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onBannerAdClickedRecordedFailed:error:",
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@AppierAds@objc(pl)APRBannerAdDelegate",
+        "mangledName": "$s9AppierAds19APRBannerAdDelegateP",
+        "moduleName": "AppierAds",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "APRBannerAd",
+        "printedName": "APRBannerAd",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "delegate",
+            "printedName": "delegate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WeakStorage",
+                "printedName": "(any AppierAds.APRBannerAdDelegate)?"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AppierAds@objc(cs)APRBannerAd(py)delegate",
+            "mangledName": "$s9AppierAds11APRBannerAdC8delegateAA0cD8Delegate_pSgvp",
+            "moduleName": "AppierAds",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "ReferenceOwnership",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "ownership": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any AppierAds.APRBannerAdDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "APRBannerAdDelegate",
+                        "printedName": "any AppierAds.APRBannerAdDelegate",
+                        "usr": "c:@M@AppierAds@objc(pl)APRBannerAdDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AppierAds@objc(cs)APRBannerAd(im)delegate",
+                "mangledName": "$s9AppierAds11APRBannerAdC8delegateAA0cD8Delegate_pSgvg",
+                "moduleName": "AppierAds",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any AppierAds.APRBannerAdDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "APRBannerAdDelegate",
+                        "printedName": "any AppierAds.APRBannerAdDelegate",
+                        "usr": "c:@M@AppierAds@objc(pl)APRBannerAdDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AppierAds@objc(cs)APRBannerAd(im)setDelegate:",
+                "mangledName": "$s9AppierAds11APRBannerAdC8delegateAA0cD8Delegate_pSgvs",
+                "moduleName": "AppierAds",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9AppierAds11APRBannerAdC8delegateAA0cD8Delegate_pSgvM",
+                "mangledName": "$s9AppierAds11APRBannerAdC8delegateAA0cD8Delegate_pSgvM",
+                "moduleName": "AppierAds",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(adUnitId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "APRBannerAd",
+                "printedName": "AppierAds.APRBannerAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRBannerAd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRAdUnitIdentifier",
+                "printedName": "any AppierAds.APRAdUnitIdentifier",
+                "usr": "c:@M@AppierAds@objc(pl)APRAdUnitIdentifier"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@AppierAds@objc(cs)APRBannerAd(im)initWithAdUnitId:",
+            "mangledName": "$s9AppierAds11APRBannerAdC8adUnitIdAcA05APRAdF10Identifier_p_tcfc",
+            "moduleName": "AppierAds",
+            "overriding": true,
+            "objc_name": "initWithAdUnitId:",
+            "declAttributes": [
+              "Override",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "load",
+            "printedName": "load()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(cs)APRBannerAd(im)load",
+            "mangledName": "$s9AppierAds11APRBannerAdC4loadyyF",
+            "moduleName": "AppierAds",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@AppierAds@objc(cs)APRBannerAd",
+        "mangledName": "$s9AppierAds11APRBannerAdC",
+        "moduleName": "AppierAds",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:@M@AppierAds@objc(cs)AppierBaseAd",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "AppierAds.AppierBaseAd",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
@@ -2480,6 +3025,561 @@
         "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "AppierAds"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "APRInterstitialAdDelegate",
+        "printedName": "APRInterstitialAdDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "onAdNoBid",
+            "printedName": "onAdNoBid(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRInterstitialAd",
+                "printedName": "AppierAds.APRInterstitialAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRInterstitialAdDelegate(im)onInterstitialAdNoBid:",
+            "mangledName": "$s9AppierAds25APRInterstitialAdDelegateP02onD5NoBidyyAA0cD0CF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRInterstitialAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRInterstitialAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onInterstitialAdNoBid:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdLoaded",
+            "printedName": "onAdLoaded(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRInterstitialAd",
+                "printedName": "AppierAds.APRInterstitialAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRInterstitialAdDelegate(im)onInterstitialAdLoaded:",
+            "mangledName": "$s9AppierAds25APRInterstitialAdDelegateP02onD6LoadedyyAA0cD0CF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRInterstitialAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRInterstitialAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onInterstitialAdLoaded:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdLoadedFailed",
+            "printedName": "onAdLoadedFailed(_:error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRInterstitialAd",
+                "printedName": "AppierAds.APRInterstitialAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRError",
+                "printedName": "AppierAds.APRError",
+                "usr": "c:@M@AppierAds@objc(cs)APRError"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRInterstitialAdDelegate(im)onInterstitialAdLoadedFailed:error:",
+            "mangledName": "$s9AppierAds25APRInterstitialAdDelegateP02onD12LoadedFailed_5erroryAA0cD0C_AA8APRErrorCtF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRInterstitialAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRInterstitialAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onInterstitialAdLoadedFailed:error:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdShown",
+            "printedName": "onAdShown(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRInterstitialAd",
+                "printedName": "AppierAds.APRInterstitialAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRInterstitialAdDelegate(im)onInterstitialAdShown:",
+            "mangledName": "$s9AppierAds25APRInterstitialAdDelegateP02onD5ShownyyAA0cD0CF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRInterstitialAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRInterstitialAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onInterstitialAdShown:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdShownFailed",
+            "printedName": "onAdShownFailed(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRInterstitialAd",
+                "printedName": "AppierAds.APRInterstitialAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRInterstitialAdDelegate(im)onInterstitialAdShownFailed:",
+            "mangledName": "$s9AppierAds25APRInterstitialAdDelegateP02onD11ShownFailedyyAA0cD0CF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRInterstitialAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRInterstitialAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onInterstitialAdShownFailed:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdDismiss",
+            "printedName": "onAdDismiss(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRInterstitialAd",
+                "printedName": "AppierAds.APRInterstitialAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRInterstitialAdDelegate(im)onInterstitialAdDismiss:",
+            "mangledName": "$s9AppierAds25APRInterstitialAdDelegateP02onD7DismissyyAA0cD0CF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRInterstitialAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRInterstitialAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onInterstitialAdDismiss:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdClickedRecorded",
+            "printedName": "onAdClickedRecorded(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRInterstitialAd",
+                "printedName": "AppierAds.APRInterstitialAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(pl)APRInterstitialAdDelegate(im)onInterstitialAdClickedRecorded:",
+            "mangledName": "$s9AppierAds25APRInterstitialAdDelegateP02onD15ClickedRecordedyyAA0cD0CF",
+            "moduleName": "AppierAds",
+            "genericSig": "<τ_0_0 where τ_0_0 : AppierAds.APRInterstitialAdDelegate>",
+            "sugared_genericSig": "<Self where Self : AppierAds.APRInterstitialAdDelegate>",
+            "protocolReq": true,
+            "objc_name": "onInterstitialAdClickedRecorded:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@AppierAds@objc(pl)APRInterstitialAdDelegate",
+        "mangledName": "$s9AppierAds25APRInterstitialAdDelegateP",
+        "moduleName": "AppierAds",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "APRInterstitialAd",
+        "printedName": "APRInterstitialAd",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "delegate",
+            "printedName": "delegate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WeakStorage",
+                "printedName": "(any AppierAds.APRInterstitialAdDelegate)?"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd(py)delegate",
+            "mangledName": "$s9AppierAds17APRInterstitialAdC8delegateAA0cD8Delegate_pSgvp",
+            "moduleName": "AppierAds",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "ReferenceOwnership",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "ownership": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any AppierAds.APRInterstitialAdDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "APRInterstitialAdDelegate",
+                        "printedName": "any AppierAds.APRInterstitialAdDelegate",
+                        "usr": "c:@M@AppierAds@objc(pl)APRInterstitialAdDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd(im)delegate",
+                "mangledName": "$s9AppierAds17APRInterstitialAdC8delegateAA0cD8Delegate_pSgvg",
+                "moduleName": "AppierAds",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any AppierAds.APRInterstitialAdDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "APRInterstitialAdDelegate",
+                        "printedName": "any AppierAds.APRInterstitialAdDelegate",
+                        "usr": "c:@M@AppierAds@objc(pl)APRInterstitialAdDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd(im)setDelegate:",
+                "mangledName": "$s9AppierAds17APRInterstitialAdC8delegateAA0cD8Delegate_pSgvs",
+                "moduleName": "AppierAds",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9AppierAds17APRInterstitialAdC8delegateAA0cD8Delegate_pSgvM",
+                "mangledName": "$s9AppierAds17APRInterstitialAdC8delegateAA0cD8Delegate_pSgvM",
+                "moduleName": "AppierAds",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(adUnitId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "APRInterstitialAd",
+                "printedName": "AppierAds.APRInterstitialAd",
+                "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APRAdUnitIdentifier",
+                "printedName": "any AppierAds.APRAdUnitIdentifier",
+                "usr": "c:@M@AppierAds@objc(pl)APRAdUnitIdentifier"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd(im)initWithAdUnitId:",
+            "mangledName": "$s9AppierAds17APRInterstitialAdC8adUnitIdAcA05APRAdF10Identifier_p_tcfc",
+            "moduleName": "AppierAds",
+            "overriding": true,
+            "objc_name": "initWithAdUnitId:",
+            "declAttributes": [
+              "Override",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "load",
+            "printedName": "load()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd(im)load",
+            "mangledName": "$s9AppierAds17APRInterstitialAdC4loadyyF",
+            "moduleName": "AppierAds",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "show",
+            "printedName": "show(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd(im)showFrom:",
+            "mangledName": "$s9AppierAds17APRInterstitialAdC4show4fromySo16UIViewControllerC_tF",
+            "moduleName": "AppierAds",
+            "objc_name": "showFrom:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@AppierAds@objc(cs)APRInterstitialAd",
+        "mangledName": "$s9AppierAds17APRInterstitialAdC",
+        "moduleName": "AppierAds",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:@M@AppierAds@objc(cs)AppierBaseAd",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "AppierAds.AppierBaseAd",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
       },
       {
         "kind": "Import",
@@ -6580,6 +7680,30 @@
       },
       {
         "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "AppierAds",
+        "declAttributes": [
+          "Preconcurrency"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit.UIGestureRecognizerSubclass",
+        "printedName": "UIKit.UIGestureRecognizerSubclass",
+        "declKind": "Import",
+        "moduleName": "AppierAds"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AppierAds"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -7050,6 +8174,13 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AppierAds"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "AppierAds"
       },
@@ -7695,6 +8826,13 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AppierAds"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -7891,6 +9029,27 @@
       "value": "[(\"Content-Type\", \"application\/json\"), (\"Accept\", \"application\/json\")]"
     },
     {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3824,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3857,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Banner\/APRBannerAd.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4006,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Banner\/Model\/APRBannerAdModel.swift",
       "kind": "StringLiteral",
       "offset": 286,
@@ -7899,17 +9058,24 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
-      "kind": "StringLiteral",
-      "offset": 737,
-      "length": 8,
-      "value": "\"appier\""
+      "kind": "BooleanLiteral",
+      "offset": 1128,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
-      "kind": "Array",
-      "offset": 1118,
-      "length": 2,
-      "value": "[]"
+      "kind": "BooleanLiteral",
+      "offset": 1161,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Banner\/APRBannerAdView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1207,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/AdExtras\/APRDataKey.swift",
@@ -8137,73 +9303,115 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2678,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "BooleanLiteral",
-      "offset": 1024,
+      "offset": 2711,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
       "kind": "BooleanLiteral",
-      "offset": 1072,
+      "offset": 3268,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3307,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAd.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3340,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 879,
+      "offset": 1210,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
-      "kind": "StringLiteral",
-      "offset": 1053,
-      "length": 8,
-      "value": "\"appier\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1196,
+      "offset": 1347,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1460,
+      "offset": 1645,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1843,
+      "offset": 2024,
       "length": 34,
       "value": "\"appier_interstitial_button_close\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1887,
+      "offset": 2068,
       "length": 5,
       "value": "\"png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1897,
+      "offset": 2078,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
-      "kind": "Array",
-      "offset": 2199,
-      "length": 2,
-      "value": "[]"
+      "kind": "StringLiteral",
+      "offset": 2182,
+      "length": 7,
+      "value": "\"Close\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2385,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2490,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2534,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Interstitial\/APRInterstitialAdViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5973,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Logger\/APRLogger.swift",
@@ -8299,28 +9507,28 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "BooleanLiteral",
-      "offset": 5199,
+      "offset": 5436,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
-      "offset": 22492,
+      "offset": 23803,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
-      "offset": 22660,
+      "offset": 23971,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Native\/APRNativeAd.swift",
       "kind": "IntegerLiteral",
-      "offset": 22828,
+      "offset": 24139,
       "length": 1,
       "value": "0"
     },
@@ -8420,7 +9628,7 @@
       "kind": "StringLiteral",
       "offset": 649,
       "length": 7,
-      "value": "\"2.2.0\""
+      "value": "\"2.3.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Base\/AppierBaseAd.swift",
@@ -8453,14 +9661,14 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Information\/Network\/CellularService.swift",
       "kind": "Array",
-      "offset": 232,
+      "offset": 305,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Information\/Network\/CellularService.swift",
       "kind": "Array",
-      "offset": 285,
+      "offset": 358,
       "length": 2,
       "value": "[]"
     },
@@ -8484,6 +9692,27 @@
       "offset": 383,
       "length": 9,
       "value": "\"unknown\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Base\/CreativeTapMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 661,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Base\/CreativeTapMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 802,
+      "length": 2,
+      "value": "45"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Base\/CreativeTapMonitor.swift",
+      "kind": "Dictionary",
+      "offset": 1434,
+      "length": 3,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Network\/DirectURLRequest.swift",
@@ -8631,6 +9860,13 @@
       "offset": 3866,
       "length": 14,
       "value": "\"gdpr_applies\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Native\/NativeAdVisibilityProbe.swift",
+      "kind": "FloatLiteral",
+      "offset": 834,
+      "length": 3,
+      "value": "0.2"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAd.swift",
@@ -8796,7 +10032,7 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-ads-ios\/appier-ads-ios\/AppierAdsSdk\/Ad\/Native\/Video\/NativeVideoAdView.swift",
       "kind": "BooleanLiteral",
-      "offset": 24001,
+      "offset": 23539,
       "length": 5,
       "value": "false"
     },
