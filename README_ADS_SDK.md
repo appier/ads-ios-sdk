@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- iOS 12.0+
+- iOS 13.0+
 - [Aistra](https://github.com/appier/ads-aistra-ios), Appier's device-signal
   SDK. AppierAds links it but does not contain it, so your app must ship both
   frameworks. Swift Package Manager does this for you.
@@ -21,7 +21,7 @@ or add it to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/appier/ads-ios-sdk", from: "2.2.0")
+    .package(url: "https://github.com/appier/ads-ios-sdk", from: "2.3.0")
 ],
 targets: [
     .target(
@@ -33,15 +33,15 @@ targets: [
 ]
 ```
 
-Aistra is resolved automatically.
+Swift Package Manager resolves Aistra 2.2.0 automatically for AppierAds 2.3.0.
 
 ### Direct download (manual)
 
 1. Download `AppierAdsFramework.zip` from the
    [latest release](https://github.com/appier/ads-ios-sdk/releases) and unzip it.
 2. Download `AistraFramework.zip` from the
-   [Aistra release](https://github.com/appier/ads-aistra-ios/releases) that the
-   AppierAds release notes name, and unzip it.
+   [Aistra 2.2.0 release](https://github.com/appier/ads-aistra-ios/releases/tag/2.2.0)
+   for AppierAds 2.3.0 and unzip it.
 3. Drag `AppierAds.xcframework` and `Aistra.xcframework` into your target's
    **Frameworks, Libraries, and Embedded Content** with **Embed & Sign**.
 
